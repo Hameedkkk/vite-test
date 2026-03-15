@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "vite-project",
+=======
+  "name": "test-vite-app",
+>>>>>>> 511461c (Initial Vite React app with simple HTML)
   "private": true,
   "version": "0.0.0",
   "type": "module",
